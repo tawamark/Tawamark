@@ -1,42 +1,61 @@
-<div align="center">
+ <h1 align="center">Thauan Gustavo Kerber</h1>
 
-# Thauan Kerber
+<p align="center">
+  <strong>Tecnologia da Informação | Sistemas Empresariais | Transformação Digital</strong>
+</p>
 
-### Laravel Developer | PHP & Backend Engineering
-
-Developing reliable backend systems, RESTful APIs and business applications with Laravel.
-
-</div>
-
----
-
-## About Me
-
-I'm a **Laravel Developer** and **Computer Science undergraduate** focused on backend development with **PHP and Laravel**.
-
-My professional experience includes developing and maintaining **business applications, RESTful APIs, relational databases and third-party integrations**.
-
-I work across the application lifecycle, from backend architecture and database design to asynchronous processing and production deployment.
-
-My development approach prioritizes **clean code, maintainability, security and performance**, with an emphasis on building reliable software solutions for real business needs.
+<p align="center">
+  Tecnologia aplicada aos negócios, processos e soluções digitais.
+</p>
 
 ---
 
-## Technical Expertise
+## Sobre mim
 
-- **Laravel & PHP** - Backend development and application architecture
-- **API Development** - RESTful APIs and third-party integrations
-- **Database Engineering** - MySQL, Eloquent ORM and query optimization
-- **Asynchronous Processing** - Laravel Queues, Jobs and Redis
-- **Authentication & Authorization** - Secure access control and application security
-- **Business Applications** - Business logic, workflow automation and system integrations
+Sou profissional de tecnologia e estudante de Ciência da Computação na Universidade do Oeste de Santa Catarina (UNOESC).
 
----
+Possuo experiência na implementação e gestão de sistemas empresariais, automação de processos, integração de plataformas e administração de infraestrutura tecnológica.
 
-## Technology Stack
+Meu foco está na aplicação da tecnologia para solucionar problemas reais, otimizar operações e atender às necessidades dos negócios.
 
-<div align="left">
+## Áreas de atuação
 
-<img src="https://skillicons.dev/icons?i=laravel,php,mysql,redis" alt="Laravel, PHP, MySQL and Redis" />
+- Sistemas empresariais e transformação digital
+- Automação de processos
+- Arquitetura e implementação de soluções
+- Integração de sistemas e serviços
+- Infraestrutura e administração de servidores
+- Gestão de produtos digitais e plataformas SaaS
+- Inteligência artificial aplicada à produtividade
 
-</div>
+## Tecnologias e ferramentas
+
+### Infraestrutura
+
+[![Infraestrutura](https://skillicons.dev/icons?i=ubuntu,nginx,cloudflare,windows)](https://skillicons.dev)
+
+### Banco de dados e versionamento
+
+[![Ferramentas](https://skillicons.dev/icons?i=mysql,git,github)](https://skillicons.dev)
+
+### Tecnologias utilizadas em projetos
+
+[![Tecnologias](https://skillicons.dev/icons?i=laravel,php,redis)](https://skillicons.dev)
+
+### Inteligência artificial
+
+![ChatGPT](https://img.shields.io/badge/ChatGPT-212121?style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+
+## Formação acadêmica
+
+**Ciência da Computação**
+
+Universidade do Oeste de Santa Catarina (UNOESC)
+
+2024 • Em andamento
+
+## Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/thauan­kerber/)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thauangustavok@gmail.com)
